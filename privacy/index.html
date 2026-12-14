@@ -45,7 +45,7 @@
 <main>
   <div class="top"><a href="/">‹ Onla</a></div>
   <h1>Privacy</h1>
-  <p class="date">Effective October 25, 2026</p>
+  <p class="date">Updated December 13, 2026</p>
 
   <p class="lede">Your trips are yours. Onla works fully offline with no account, sells nothing to anyone, shows no ads, and does no cross-app tracking. This page explains the whole picture.</p>
 
@@ -86,7 +86,15 @@
   <p>If you allow notifications, we store a push token for your device so we can tell you when a forwarded booking is ready to review and, on trips you organize, when someone joins or asks to view. Decline, and everything still works — arrivals just wait quietly in the app.</p>
 
   <h2>Places, weather, flights, and photos</h2>
-  <p>When you search for a destination, Onla asks mapping, geocoding, weather, and photo services (such as Pexels for destination imagery) about that <em>place</em>. These lookups carry the place — not your identity.</p>
+  <p>Onla asks these services about <em>places</em>, never about you:</p>
+  <ul>
+    <li><strong>Komoot</strong> (place search, through its Photon service): what you type when you search for a destination, and, when you import a calendar, the position of a booking whose town isn't clear. Sent straight from your device.</li>
+    <li><strong>Open-Meteo</strong> (weather): the position of a trip's places, rounded to about a kilometre, and the trip's dates. Sent straight from your device.</li>
+    <li><strong>Pexels</strong> and <strong>Openverse</strong> (cover photos): the destination's name, sent from our servers. The photo you pick then loads from where it's kept: Pexels, Flickr, rawpixel, or the WordPress photo directory.</li>
+    <li><strong>Maps:</strong> the iPhone app uses Apple Maps; the web app uses <strong>OpenFreeMap</strong>. Each sees the part of the map you're looking at.</li>
+    <li><strong>ExchangeRate-API</strong> (currency rates): a request for today's rates, carrying nothing about you or your trips.</li>
+  </ul>
+  <p>These requests carry no name, email address, or account. Like any request on the internet, the ones sent straight from your device show the service your device's internet address.</p>
   <p>If you're signed in, Onla checks your upcoming flights with two flight data services to show terminals, gates, delays, and baggage belts: <strong>AeroDataBox</strong>, starting a few days before each flight, and <strong>FlightAware</strong>, around the day you fly. Each lookup carries only the airline, flight number, and date — not your name, seat, or confirmation number.</p>
 
   <h2>Diagnostics</h2>
